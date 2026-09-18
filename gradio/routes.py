@@ -137,6 +137,7 @@ import shutil
 import tempfile
 
 mimetypes.init()
+mimetypes.add_type("audio/mp4", ".m4b")
 
 STATIC_TEMPLATE_LIB = cast(
     DeveloperPath,
@@ -163,9 +164,11 @@ XSS_SAFE_MIMETYPES = {
     "audio/mpeg",
     "audio/wav",
     "audio/ogg",
+    "audio/mp4",
     "video/mp4",
     "video/webm",
     "video/ogg",
+    "video/quicktime",
     "text/plain",
     "application/json",
 }
